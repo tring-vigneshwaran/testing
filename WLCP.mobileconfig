@@ -84,7 +84,7 @@
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>ProxyServer</key>
-			<string>10.1.1.8</string>
+			<string>10.1.0.78</string>
 			<key>ProxyServerPort</key>
 			<integer>8888</integer>
 			<key>ProxyType</key>
